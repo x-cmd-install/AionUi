@@ -37,22 +37,22 @@ Total: **288,387** lines of code across **2000** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 35,086 · **Forks**: 3,680 · **Open issues**: 1,647 · **Contributors**: 117
+- **Stars**: 35,096 · **Forks**: 3,681 · **Open issues**: 1,649 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 170 · **Merged PRs**: 1939 · **Open PRs**: 179 · **Closed issues**: 894 · **Open issues**: 753 · **Commits**: 6002
+- **Releases**: 170 · **Merged PRs**: 1939 · **Open PRs**: 178 · **Closed issues**: 894 · **Open issues**: 755 · **Commits**: 6002
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 14 | 0 | 14 | 0 |
-| last60d | 2026-10-31 | 0 | 5 | 24 | 0 | 34 | 11 |
-| 90d | 2026-10-01 | 0 | 9 | 36 | 6 | 65 | 14 |
-| last180d | 2026-07-03 | 33 | 284 | 142 | 106 | 261 | 279 |
-| 360d | 2026-01-04 | 100 | 1695 | 179 | 781 | 744 | 2902 |
-| last720d | 2025-01-09 | 100 | 1939 | 179 | 894 | 753 | 6002 |
+| 30d | 2026-12-01 | 0 | 0 | 15 | 0 | 15 | 0 |
+| last60d | 2026-11-01 | 0 | 5 | 25 | 0 | 36 | 11 |
+| 90d | 2026-10-02 | 0 | 9 | 36 | 5 | 66 | 14 |
+| last180d | 2026-07-04 | 32 | 283 | 141 | 105 | 263 | 279 |
+| 360d | 2026-01-05 | 100 | 1695 | 178 | 781 | 745 | 2902 |
+| last720d | 2025-01-10 | 100 | 1939 | 178 | 894 | 755 | 6002 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for AionUi lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:39:46Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:44:18Z._
